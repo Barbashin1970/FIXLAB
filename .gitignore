@@ -1,0 +1,11 @@
+# Авторские исходники/эталоны — не публиковать студентам
+/private/
+.DS_Store
+.venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+/models/
+*.pt
+*.onnx
