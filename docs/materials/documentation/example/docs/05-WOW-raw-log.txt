@@ -1,0 +1,22 @@
+Учебный пример; код намеренно подготовлен преподавателем, LLM не запускалась.
+
+СЫРОЙ ВАРИАНТ
+Случай                         Ожидание        Факт               Итог
+Ровное деление                 2               2                  PASS
+Остаток                        3               2                  FAIL
+Пустая партия                  0               0                  PASS
+Отрицательное количество       ValueError      -1                 FAIL
+Нулевая вместимость            ValueError      ZeroDivisionError  FAIL
+Логическое значение            ValueError      0                  FAIL
+2/6; FAILED
+
+ПРОВЕРЕННЫЙ ВАРИАНТ
+Случай                         Ожидание        Факт               Итог
+Ровное деление                 2               2                  PASS
+Остаток                        3               3                  PASS
+Пустая партия                  0               0                  PASS
+Отрицательное количество       ValueError      ValueError         PASS
+Нулевая вместимость            ValueError      ValueError         PASS
+Логическое значение            ValueError      ValueError         PASS
+6/6; SUCCESS в пределах набора
+

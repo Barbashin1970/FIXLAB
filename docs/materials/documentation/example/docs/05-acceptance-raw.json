@@ -1,0 +1,127 @@
+{
+  "command": "python3 tests/run_acceptance.py",
+  "timestamp": "2026-12-30T17:34:23.450031+00:00",
+  "python": "3.12.0",
+  "sha256": "a0bf9037fc7204ef7be259d37a58a17d4a22be777a6eb5e36bd1ac01646adfb5",
+  "passed": 13,
+  "total": 13,
+  "rows": [
+    {
+      "test": "QC-T01",
+      "requirement": "QC-01",
+      "items": "24",
+      "per_pack": "12",
+      "expected": 2,
+      "actual": 2,
+      "status": "PASS"
+    },
+    {
+      "test": "QC-T02",
+      "requirement": "QC-02",
+      "items": "25",
+      "per_pack": "12",
+      "expected": 3,
+      "actual": 3,
+      "status": "PASS"
+    },
+    {
+      "test": "QC-T03",
+      "requirement": "QC-03",
+      "items": "0",
+      "per_pack": "12",
+      "expected": 0,
+      "actual": 0,
+      "status": "PASS"
+    },
+    {
+      "test": "QC-T04",
+      "requirement": "QC-04",
+      "items": "-1",
+      "per_pack": "12",
+      "expected": "ValueError",
+      "actual": "ValueError",
+      "status": "PASS"
+    },
+    {
+      "test": "QC-T05",
+      "requirement": "QC-05",
+      "items": "10",
+      "per_pack": "0",
+      "expected": "ValueError",
+      "actual": "ValueError",
+      "status": "PASS"
+    },
+    {
+      "test": "QC-T06",
+      "requirement": "QC-06",
+      "items": "True",
+      "per_pack": "12",
+      "expected": "ValueError",
+      "actual": "ValueError",
+      "status": "PASS"
+    },
+    {
+      "test": "QC-T07",
+      "requirement": "QC-02",
+      "items": "11",
+      "per_pack": "5",
+      "expected": 3,
+      "actual": 3,
+      "status": "PASS"
+    },
+    {
+      "test": "QC-T08",
+      "requirement": "QC-05",
+      "items": "10",
+      "per_pack": "-2",
+      "expected": "ValueError",
+      "actual": "ValueError",
+      "status": "PASS"
+    },
+    {
+      "test": "QC-T09",
+      "requirement": "QC-06",
+      "items": "1.5",
+      "per_pack": "12",
+      "expected": "ValueError",
+      "actual": "ValueError",
+      "status": "PASS"
+    },
+    {
+      "test": "QC-T10",
+      "requirement": "QC-06",
+      "items": "10",
+      "per_pack": "3.5",
+      "expected": "ValueError",
+      "actual": "ValueError",
+      "status": "PASS"
+    },
+    {
+      "test": "QC-T11",
+      "requirement": "QC-06",
+      "items": "10",
+      "per_pack": "True",
+      "expected": "ValueError",
+      "actual": "ValueError",
+      "status": "PASS"
+    },
+    {
+      "test": "QC-T12",
+      "requirement": "QC-06",
+      "items": "'10'",
+      "per_pack": "12",
+      "expected": "ValueError",
+      "actual": "ValueError",
+      "status": "PASS"
+    },
+    {
+      "test": "QC-T13",
+      "requirement": "QC-06",
+      "items": "10",
+      "per_pack": "None",
+      "expected": "ValueError",
+      "actual": "ValueError",
+      "status": "PASS"
+    }
+  ]
+}

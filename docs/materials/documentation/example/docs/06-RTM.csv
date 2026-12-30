@@ -1,0 +1,14 @@
+﻿Требование,Испытание,items,per_pack,Ожидание,Факт,Статус,Свидетельство,SHA-256 версии
+QC-01,QC-T01,24,12,2,2,PASS,05-acceptance-raw.json,a0bf9037fc7204ef7be259d37a58a17d4a22be777a6eb5e36bd1ac01646adfb5
+QC-02,QC-T02,25,12,3,3,PASS,05-acceptance-raw.json,a0bf9037fc7204ef7be259d37a58a17d4a22be777a6eb5e36bd1ac01646adfb5
+QC-03,QC-T03,0,12,0,0,PASS,05-acceptance-raw.json,a0bf9037fc7204ef7be259d37a58a17d4a22be777a6eb5e36bd1ac01646adfb5
+QC-04,QC-T04,-1,12,ValueError,ValueError,PASS,05-acceptance-raw.json,a0bf9037fc7204ef7be259d37a58a17d4a22be777a6eb5e36bd1ac01646adfb5
+QC-05,QC-T05,10,0,ValueError,ValueError,PASS,05-acceptance-raw.json,a0bf9037fc7204ef7be259d37a58a17d4a22be777a6eb5e36bd1ac01646adfb5
+QC-06,QC-T06,True,12,ValueError,ValueError,PASS,05-acceptance-raw.json,a0bf9037fc7204ef7be259d37a58a17d4a22be777a6eb5e36bd1ac01646adfb5
+QC-02,QC-T07,11,5,3,3,PASS,05-acceptance-raw.json,a0bf9037fc7204ef7be259d37a58a17d4a22be777a6eb5e36bd1ac01646adfb5
+QC-05,QC-T08,10,-2,ValueError,ValueError,PASS,05-acceptance-raw.json,a0bf9037fc7204ef7be259d37a58a17d4a22be777a6eb5e36bd1ac01646adfb5
+QC-06,QC-T09,1.5,12,ValueError,ValueError,PASS,05-acceptance-raw.json,a0bf9037fc7204ef7be259d37a58a17d4a22be777a6eb5e36bd1ac01646adfb5
+QC-06,QC-T10,10,3.5,ValueError,ValueError,PASS,05-acceptance-raw.json,a0bf9037fc7204ef7be259d37a58a17d4a22be777a6eb5e36bd1ac01646adfb5
+QC-06,QC-T11,10,True,ValueError,ValueError,PASS,05-acceptance-raw.json,a0bf9037fc7204ef7be259d37a58a17d4a22be777a6eb5e36bd1ac01646adfb5
+QC-06,QC-T12,'10',12,ValueError,ValueError,PASS,05-acceptance-raw.json,a0bf9037fc7204ef7be259d37a58a17d4a22be777a6eb5e36bd1ac01646adfb5
+QC-06,QC-T13,10,None,ValueError,ValueError,PASS,05-acceptance-raw.json,a0bf9037fc7204ef7be259d37a58a17d4a22be777a6eb5e36bd1ac01646adfb5
