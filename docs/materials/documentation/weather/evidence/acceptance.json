@@ -1,0 +1,210 @@
+{
+  "timestamp": "2026-12-31T00:44:38+07:00",
+  "python": "3.12.0",
+  "source_sha256": "7616abefb52d5575d30e3965e75a3ae96a5487d75e509d521cd6174a1d485ae2",
+  "cases_sha256": "bf5639c2bccecb8762f9e65b459c05ea7980a104d84fcb63157a165148c0b478",
+  "planned": 20,
+  "passed": 20,
+  "results": [
+    {
+      "test_id": "MS-T01",
+      "requirement": "MS-01",
+      "method": "function",
+      "input": "0",
+      "expected": "NORMAL",
+      "actual": "NORMAL",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test_id": "MS-T02",
+      "requirement": "MS-01",
+      "method": "function",
+      "input": "11.9",
+      "expected": "NORMAL",
+      "actual": "NORMAL",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test_id": "MS-T03",
+      "requirement": "MS-02",
+      "method": "function",
+      "input": "12.0",
+      "expected": "REVIEW",
+      "actual": "REVIEW",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test_id": "MS-T04",
+      "requirement": "MS-02",
+      "method": "function",
+      "input": "12.1",
+      "expected": "REVIEW",
+      "actual": "REVIEW",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test_id": "MS-T05",
+      "requirement": "MS-03",
+      "method": "function",
+      "input": "-1",
+      "expected": "UNKNOWN",
+      "actual": "UNKNOWN",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test_id": "MS-T06",
+      "requirement": "MS-03",
+      "method": "function",
+      "input": "None",
+      "expected": "UNKNOWN",
+      "actual": "UNKNOWN",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test_id": "MS-T07",
+      "requirement": "MS-03",
+      "method": "function",
+      "input": "\"нет данных\"",
+      "expected": "UNKNOWN",
+      "actual": "UNKNOWN",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test_id": "MS-T08",
+      "requirement": "MS-03",
+      "method": "function",
+      "input": "True",
+      "expected": "UNKNOWN",
+      "actual": "UNKNOWN",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test_id": "MS-T09",
+      "requirement": "MS-03",
+      "method": "function",
+      "input": "NaN",
+      "expected": "UNKNOWN",
+      "actual": "UNKNOWN",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test_id": "MS-T10",
+      "requirement": "MS-03",
+      "method": "function",
+      "input": "+inf",
+      "expected": "UNKNOWN",
+      "actual": "UNKNOWN",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test_id": "MS-T11",
+      "requirement": "MS-03",
+      "method": "function",
+      "input": "-inf",
+      "expected": "UNKNOWN",
+      "actual": "UNKNOWN",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test_id": "MS-T12",
+      "requirement": "MS-04",
+      "method": "cli",
+      "input": "8.5",
+      "expected": "NORMAL",
+      "actual": "NORMAL",
+      "status": "PASS",
+      "detail": "Скорость ветра, м/с (пример 8.5): Температура (учебная): -15 °C\nВетер: 8.5 м/с\nСигнал: NORMAL"
+    },
+    {
+      "test_id": "MS-T13",
+      "requirement": "MS-04",
+      "method": "cli",
+      "input": "12",
+      "expected": "REVIEW",
+      "actual": "REVIEW",
+      "status": "PASS",
+      "detail": "Скорость ветра, м/с (пример 8.5): Температура (учебная): -15 °C\nВетер: 12.0 м/с\nСигнал: REVIEW"
+    },
+    {
+      "test_id": "MS-T14",
+      "requirement": "MS-04",
+      "method": "cli",
+      "input": "0",
+      "expected": "NORMAL",
+      "actual": "NORMAL",
+      "status": "PASS",
+      "detail": "Скорость ветра, м/с (пример 8.5): Температура (учебная): -15 °C\nВетер: 0.0 м/с\nСигнал: NORMAL"
+    },
+    {
+      "test_id": "MS-T15",
+      "requirement": "MS-05",
+      "method": "cli",
+      "input": "нет данных",
+      "expected": "UNKNOWN",
+      "actual": "UNKNOWN",
+      "status": "PASS",
+      "detail": "Скорость ветра, м/с (пример 8.5): Сигнал: UNKNOWN"
+    },
+    {
+      "test_id": "MS-T16",
+      "requirement": "MS-05",
+      "method": "cli",
+      "input": "-1",
+      "expected": "UNKNOWN",
+      "actual": "UNKNOWN",
+      "status": "PASS",
+      "detail": "Скорость ветра, м/с (пример 8.5): Температура (учебная): -15 °C\nВетер: -1.0 м/с\nСигнал: UNKNOWN"
+    },
+    {
+      "test_id": "MS-T17",
+      "requirement": "MS-05",
+      "method": "cli",
+      "input": "nan",
+      "expected": "UNKNOWN",
+      "actual": "UNKNOWN",
+      "status": "PASS",
+      "detail": "Скорость ветра, м/с (пример 8.5): Температура (учебная): -15 °C\nВетер: nan м/с\nСигнал: UNKNOWN"
+    },
+    {
+      "test_id": "MS-T18",
+      "requirement": "MS-05",
+      "method": "cli",
+      "input": "inf",
+      "expected": "UNKNOWN",
+      "actual": "UNKNOWN",
+      "status": "PASS",
+      "detail": "Скорость ветра, м/с (пример 8.5): Температура (учебная): -15 °C\nВетер: inf м/с\nСигнал: UNKNOWN"
+    },
+    {
+      "test_id": "MS-T19",
+      "requirement": "MS-06",
+      "method": "isolated",
+      "input": "8.5",
+      "expected": "NORMAL",
+      "actual": "NORMAL",
+      "status": "PASS",
+      "detail": "Скорость ветра, м/с (пример 8.5): Температура (учебная): -15 °C\nВетер: 8.5 м/с\nСигнал: NORMAL"
+    },
+    {
+      "test_id": "MS-T20",
+      "requirement": "MS-06",
+      "method": "static",
+      "input": "weather.py",
+      "expected": "imports math; no network calls in reviewed source",
+      "actual": "imports math; no network calls in reviewed source",
+      "status": "PASS",
+      "detail": "Статический анализ импортов и вызовов для данного снимка; не сетевой мониторинг."
+    }
+  ]
+}

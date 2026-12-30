@@ -1,0 +1,22 @@
+test_above (test_weather.WindTests.test_above) ... ok
+test_at_limit (test_weather.WindTests.test_at_limit) ... FAIL
+test_below (test_weather.WindTests.test_below) ... ok
+test_invalid (test_weather.WindTests.test_invalid) ... ok
+test_negative (test_weather.WindTests.test_negative) ... ok
+test_zero (test_weather.WindTests.test_zero) ... ok
+
+======================================================================
+FAIL: test_at_limit (test_weather.WindTests.test_at_limit)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<temporary-copy>/test_weather.py", line 10, in test_at_limit
+    self.assertEqual(classify_wind(12.0), "REVIEW")
+AssertionError: 'NORMAL' != 'REVIEW'
+- NORMAL
++ REVIEW
+
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.000s
+
+FAILED (failures=1)

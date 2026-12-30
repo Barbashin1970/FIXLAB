@@ -1,0 +1,21 @@
+test_id,requirement,method,input,expected
+MS-T01,MS-01,function,0,NORMAL
+MS-T02,MS-01,function,11.9,NORMAL
+MS-T03,MS-02,function,12.0,REVIEW
+MS-T04,MS-02,function,12.1,REVIEW
+MS-T05,MS-03,function,-1,UNKNOWN
+MS-T06,MS-03,function,None,UNKNOWN
+MS-T07,MS-03,function,"""нет данных""",UNKNOWN
+MS-T08,MS-03,function,True,UNKNOWN
+MS-T09,MS-03,function,NaN,UNKNOWN
+MS-T10,MS-03,function,+inf,UNKNOWN
+MS-T11,MS-03,function,-inf,UNKNOWN
+MS-T12,MS-04,cli,8.5,NORMAL
+MS-T13,MS-04,cli,12,REVIEW
+MS-T14,MS-04,cli,0,NORMAL
+MS-T15,MS-05,cli,нет данных,UNKNOWN
+MS-T16,MS-05,cli,-1,UNKNOWN
+MS-T17,MS-05,cli,nan,UNKNOWN
+MS-T18,MS-05,cli,inf,UNKNOWN
+MS-T19,MS-06,isolated,8.5,NORMAL
+MS-T20,MS-06,static,weather.py,imports math; no network calls in reviewed source

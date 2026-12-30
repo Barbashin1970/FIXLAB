@@ -8,7 +8,7 @@ const fmt=s=>{const n=Math.max(0,Math.floor(s||0));return Math.floor(n/60)+':'+S
 const video=byId('video');video.src=lesson.video;document.title='FixLab · '+lesson.id+' · '+lesson.title;
 byId('number').textContent='ЗАНЯТИЕ '+lesson.id+' / 16';byId('title').textContent=lesson.title;
 byId('meta').textContent=lesson.chapters.length+' слайдов · видео '+fmt(lesson.duration)+' · 90 мин занятия + 45 мин самостоятельной работы';
-byId('pdf').href=lesson.pdf;byId('download').href=lesson.video;byId('terms').href='glossary.html?lesson='+lesson.id;if(['02','05','08','14','16'].includes(lesson.id)){byId('doc-practice').hidden=false;byId('doc-practice').href='documentation.html#lesson-'+lesson.id;}
+byId('pdf').href=lesson.pdf;byId('download').href=lesson.video;byId('terms').href='glossary.html?lesson='+lesson.id;if(['01','02','05','08','14','16'].includes(lesson.id)){byId('doc-practice').hidden=false;byId('doc-practice').href='documentation.html#lesson-'+lesson.id;}
 for(const [id,delta] of [['prev',-1],['next',1]]){const el=byId(id);const target=course[index+delta];if(target)el.href='lesson.html?lesson='+target.id;else{el.setAttribute('aria-disabled','true');el.tabIndex=-1;}}
 let seekPending=null;
 function seek(time){const t=Math.max(0,Math.min(time,lesson.duration));if(video.readyState<1){seekPending=t;video.load()}else video.currentTime=t;}
